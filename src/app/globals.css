@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cyberpunk Neon Glow Effects */
+.neon-glow {
+  box-shadow: 0 0 24px 4px #00fff7, 0 0 48px 8px #ff00ea33;
+}
+.neon-glow-inner {
+  box-shadow: 0 0 12px 2px #00fff799 inset, 0 0 24px 4px #ff00ea22 inset;
+}
+.neon-glow-user {
+  box-shadow: 0 0 8px 2px #ff00ea99, 0 0 16px 4px #00fff733;
+}
+.neon-glow-ai {
+  box-shadow: 0 0 8px 2px #00fff799, 0 0 16px 4px #ff00ea33;
+}
+.neon-glow-input {
+  box-shadow: 0 0 8px 2px #00fff799, 0 0 16px 4px #ff00ea33;
+}
+.neon-glow-btn {
+  box-shadow: 0 0 12px 2px #ff00ea99, 0 0 24px 4px #00fff733;
+}
